@@ -1,0 +1,10 @@
+{
+  "required": true,
+  "minVersion": "0.7.11",
+  "package": "com.thirdwick.blockoverlay.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "refmap": "mixins.blockoverlay.refmap.json",
+  "mixins": [],
+  "client": [],
+  "server": []
+}

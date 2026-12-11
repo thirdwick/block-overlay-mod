@@ -1,0 +1,13 @@
+[
+  {
+    "modid": "${id}",
+    "name": "${name}",
+    "description": "A configurable crosshair block outline powered by OneConfig.",
+    "version": "${version}",
+    "mcversion": "${mcVersionStr}",
+    "authorList": [
+      "Tarot"
+    ],
+    "dependencies": []
+  }
+]
